@@ -1,0 +1,1 @@
+Documentation is published automatically from docs/wiki/.
